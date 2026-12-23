@@ -1,0 +1,15 @@
+Glucose:
+Glucose is a type of sugar found in the blood.
+High glucose levels may indicate diabetes or elevated blood sugar.
+
+HDL:
+HDL is called good cholesterol.
+Higher HDL levels are generally beneficial for heart health.
+
+LDL:
+LDL is called bad cholesterol.
+High LDL levels may increase the risk of cardiovascular disease.
+
+Hemoglobin:
+Hemoglobin is a protein in red blood cells that carries oxygen.
+Low hemoglobin levels may indicate anemia.

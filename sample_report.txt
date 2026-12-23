@@ -1,0 +1,11 @@
+Patient Name: Ramu
+
+Blood Test Report
+
+Glucose: 145 mg/dL
+HDL: 35 mg/dL
+LDL: 170 mg/dL
+Hemoglobin: 12.5 g/dL
+
+Remarks:
+Elevated glucose and LDL levels.
